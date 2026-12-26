@@ -1,0 +1,58 @@
+// 🦋 Faerie Court [PC] — Official Faerie Court Splash Art (Seraphine_24)
+{
+  "id": "09-faerie-court",
+  "label": "🦋 Faerie Court",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d1717",
+    "foreground": "#f5f2f7",
+    "primary": "#e89ac7",
+    "primaryForeground": "#1a0c16",
+    "codeForeground": "#9ef0c8",
+    "sidebar": "#081010",
+    "card": "#162426",
+    "homeGlow": "#86efac42",
+    "border": "#a7f3d024",
+    "cardBorder": "#f5d0fe34",
+    "link": "#f0abfc",
+    "success": "#86efac",
+    "warning": "#fde047",
+    "error": "#fda4af",
+    "sidebarStrong": "#050a0a",
+    "cardStrong": "#121e20",
+    "borderStrong": "#a7f3d048",
+    "cardBorderStrong": "#f5d0fe52"
+  },
+  "syntax": {
+    "comment": "#82a69f",
+    "punctuation": "#bfd6d1",
+    "property": "#f0abfc",
+    "deleted": "#fda4af",
+    "inserted": "#86efac",
+    "tag": "#e89ac7",
+    "constant": "#fde047",
+    "number": "#fcd34d",
+    "string": "#86efac",
+    "attrName": "#fde047",
+    "builtin": "#9ef0c8",
+    "operator": "#e89ac7",
+    "variable": "#f5f2f7",
+    "attrValue": "#86efac",
+    "keyword": "#d8b4fe",
+    "function": "#86efac",
+    "className": "#f5d0fe",
+    "regex": "#f0abfc"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/09-faerie-court.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/09-faerie-court-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

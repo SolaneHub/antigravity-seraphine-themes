@@ -1,0 +1,58 @@
+// 🕊️ Battle Dove [Light · PC]
+{
+  "id": "10-battle-dove",
+  "label": "🕊️ Battle Dove",
+  "mode": "light",
+  "seeds": {
+    "background": "#e6e6ec",
+    "foreground": "#191d38",
+    "primary": "#6d28d9",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#035e91",
+    "sidebar": "#dcdce2",
+    "card": "#efeff5",
+    "homeGlow": "#818cf824",
+    "border": "#6d28d928",
+    "cardBorder": "#0284c732",
+    "link": "#9d174d",
+    "success": "#036549",
+    "warning": "#92400e",
+    "error": "#af1137",
+    "sidebarStrong": "#d3d4da",
+    "cardStrong": "#f3f3f9",
+    "borderStrong": "#6d28d94c",
+    "cardBorderStrong": "#0284c752"
+  },
+  "syntax": {
+    "comment": "#565c80",
+    "punctuation": "#444966",
+    "property": "#9d174d",
+    "deleted": "#af1137",
+    "inserted": "#036549",
+    "tag": "#6d28d9",
+    "constant": "#92400e",
+    "number": "#7235da",
+    "string": "#036549",
+    "attrName": "#92400e",
+    "builtin": "#035e91",
+    "operator": "#6d28d9",
+    "variable": "#191d38",
+    "attrValue": "#036549",
+    "keyword": "#6d28d9",
+    "function": "#036397",
+    "className": "#0c667f",
+    "regex": "#9d174d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/10-battle-dove.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/10-battle-dove-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

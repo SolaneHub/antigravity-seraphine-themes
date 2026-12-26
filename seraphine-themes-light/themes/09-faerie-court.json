@@ -1,0 +1,58 @@
+// 🦋 Faerie Court [Light · PC]
+{
+  "id": "09-faerie-court",
+  "label": "🦋 Faerie Court",
+  "mode": "light",
+  "seeds": {
+    "background": "#e3e8e6",
+    "foreground": "#162925",
+    "primary": "#9d174d",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#03674b",
+    "sidebar": "#d8dedb",
+    "card": "#ecf1ef",
+    "homeGlow": "#4ade8024",
+    "border": "#16a34a28",
+    "cardBorder": "#c026d332",
+    "link": "#86198f",
+    "success": "#116631",
+    "warning": "#824b0e",
+    "error": "#af1137",
+    "sidebarStrong": "#d0d5d3",
+    "cardStrong": "#eff4f2",
+    "borderStrong": "#16a34a4c",
+    "cardBorderStrong": "#c026d352"
+  },
+  "syntax": {
+    "comment": "#4c6c64",
+    "punctuation": "#3e5952",
+    "property": "#86198f",
+    "deleted": "#af1137",
+    "inserted": "#116631",
+    "tag": "#9d174d",
+    "constant": "#824b0e",
+    "number": "#875206",
+    "string": "#116631",
+    "attrName": "#824b0e",
+    "builtin": "#03674b",
+    "operator": "#9d174d",
+    "variable": "#162925",
+    "attrValue": "#116631",
+    "keyword": "#7e22ce",
+    "function": "#046c4e",
+    "className": "#86198f",
+    "regex": "#86198f"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/09-faerie-court.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/09-faerie-court-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

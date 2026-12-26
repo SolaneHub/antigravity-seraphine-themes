@@ -1,0 +1,58 @@
+// 🔥 Graceful Phoenix [Light · PC]
+{
+  "id": "05-graceful-phoenix",
+  "label": "🔥 Graceful Phoenix",
+  "mode": "light",
+  "seeds": {
+    "background": "#ece6e1",
+    "foreground": "#2e1b14",
+    "primary": "#904207",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#03674b",
+    "sidebar": "#e1dbd6",
+    "card": "#f4efe9",
+    "homeGlow": "#f59e0b24",
+    "border": "#b4530928",
+    "cardBorder": "#05966932",
+    "link": "#9a3412",
+    "success": "#03674b",
+    "warning": "#92400e",
+    "error": "#af1137",
+    "sidebarStrong": "#d9d3ce",
+    "cardStrong": "#f8f2ed",
+    "borderStrong": "#b453094c",
+    "cardBorderStrong": "#05966952"
+  },
+  "syntax": {
+    "comment": "#755c50",
+    "punctuation": "#5e493e",
+    "property": "#9a3412",
+    "deleted": "#af1137",
+    "inserted": "#03674b",
+    "tag": "#904207",
+    "constant": "#92400e",
+    "number": "#a7380a",
+    "string": "#03674b",
+    "attrName": "#92400e",
+    "builtin": "#03674b",
+    "operator": "#904207",
+    "variable": "#2e1b14",
+    "attrValue": "#03674b",
+    "keyword": "#9b4708",
+    "function": "#036397",
+    "className": "#854d0e",
+    "regex": "#9a3412"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/05-graceful-phoenix.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/05-graceful-phoenix-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

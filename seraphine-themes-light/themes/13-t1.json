@@ -1,0 +1,58 @@
+// 🏆 T1 [Light · PC]
+{
+  "id": "13-t1",
+  "label": "🏆 T1",
+  "mode": "light",
+  "seeds": {
+    "background": "#ece5e5",
+    "foreground": "#2b1416",
+    "primary": "#9f1239",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#92400e",
+    "sidebar": "#e2dbdb",
+    "card": "#f5eeee",
+    "homeGlow": "#dc262624",
+    "border": "#b91c1c28",
+    "cardBorder": "#b4530932",
+    "link": "#9f1239",
+    "success": "#116631",
+    "warning": "#92400e",
+    "error": "#ae1a1a",
+    "sidebarStrong": "#d9d3d2",
+    "cardStrong": "#f9f2f1",
+    "borderStrong": "#b91c1c4c",
+    "cardBorderStrong": "#b4530952"
+  },
+  "syntax": {
+    "comment": "#755557",
+    "punctuation": "#5e4345",
+    "property": "#9f1239",
+    "deleted": "#ae1a1a",
+    "inserted": "#116631",
+    "tag": "#9f1239",
+    "constant": "#92400e",
+    "number": "#974608",
+    "string": "#116631",
+    "attrName": "#92400e",
+    "builtin": "#92400e",
+    "operator": "#9f1239",
+    "variable": "#2b1416",
+    "attrValue": "#116631",
+    "keyword": "#9f1239",
+    "function": "#92400e",
+    "className": "#7f1d1d",
+    "regex": "#9f1239"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/13-t1.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/13-t1-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

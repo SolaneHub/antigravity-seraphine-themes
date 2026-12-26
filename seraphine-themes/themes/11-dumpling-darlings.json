@@ -1,0 +1,58 @@
+// 🍓 Dumpling Darlings [PC] — Official Dumpling Darlings Splash Art (Seraphine_50)
+{
+  "id": "11-dumpling-darlings",
+  "label": "🍓 Dumpling Darlings",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1c101a",
+    "foreground": "#fff3f5",
+    "primary": "#fb7185",
+    "primaryForeground": "#21060c",
+    "codeForeground": "#fcd34d",
+    "sidebar": "#130a11",
+    "card": "#291724",
+    "homeGlow": "#fb718542",
+    "border": "#fb718524",
+    "cardBorder": "#fcd34d34",
+    "link": "#f9a8d4",
+    "success": "#86efac",
+    "warning": "#fcd34d",
+    "error": "#ff6b81",
+    "sidebarStrong": "#0b0509",
+    "cardStrong": "#21121d",
+    "borderStrong": "#fb718548",
+    "cardBorderStrong": "#fcd34d52"
+  },
+  "syntax": {
+    "comment": "#af8b9c",
+    "punctuation": "#dfc2ce",
+    "property": "#f9a8d4",
+    "deleted": "#ff6b81",
+    "inserted": "#86efac",
+    "tag": "#fb7185",
+    "constant": "#fcd34d",
+    "number": "#fdba74",
+    "string": "#86efac",
+    "attrName": "#fcd34d",
+    "builtin": "#fcd34d",
+    "operator": "#fb7185",
+    "variable": "#fff3f5",
+    "attrValue": "#86efac",
+    "keyword": "#f472b6",
+    "function": "#fcd34d",
+    "className": "#ffe4e6",
+    "regex": "#f9a8d4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/11-dumpling-darlings.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/11-dumpling-darlings-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

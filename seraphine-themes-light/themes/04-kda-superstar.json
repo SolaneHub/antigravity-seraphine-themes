@@ -1,0 +1,58 @@
+// 💎 K/DA Superstar [Light · PC]
+{
+  "id": "04-kda-superstar",
+  "label": "💎 K/DA Superstar",
+  "mode": "light",
+  "seeds": {
+    "background": "#e8e6ee",
+    "foreground": "#1b1433",
+    "primary": "#7e22ce",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#0c6179",
+    "sidebar": "#dddbe3",
+    "card": "#f0eff6",
+    "homeGlow": "#a855f724",
+    "border": "#7e22ce28",
+    "cardBorder": "#0891b232",
+    "link": "#035e91",
+    "success": "#03674b",
+    "warning": "#92400e",
+    "error": "#af1137",
+    "sidebarStrong": "#d5d3da",
+    "cardStrong": "#f4f2fa",
+    "borderStrong": "#7e22ce4c",
+    "cardBorderStrong": "#0891b252"
+  },
+  "syntax": {
+    "comment": "#625580",
+    "punctuation": "#4b4066",
+    "property": "#035e91",
+    "deleted": "#af1137",
+    "inserted": "#03674b",
+    "tag": "#7e22ce",
+    "constant": "#92400e",
+    "number": "#9f1bac",
+    "string": "#03674b",
+    "attrName": "#92400e",
+    "builtin": "#0c6179",
+    "operator": "#7e22ce",
+    "variable": "#1b1433",
+    "attrValue": "#03674b",
+    "keyword": "#6d28d9",
+    "function": "#0c667f",
+    "className": "#854d0e",
+    "regex": "#035e91"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/04-kda-superstar.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/04-kda-superstar-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

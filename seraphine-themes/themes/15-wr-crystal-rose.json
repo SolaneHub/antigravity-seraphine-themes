@@ -1,0 +1,58 @@
+// 🌹 Crystal Rose · WR [Wild Rift] — Official Wild Rift Crystal Rose Splash Art
+{
+  "id": "15-wr-crystal-rose",
+  "label": "🌹 Crystal Rose · WR",
+  "mode": "dark",
+  "seeds": {
+    "background": "#181222",
+    "foreground": "#faf5fa",
+    "primary": "#f9a8d4",
+    "primaryForeground": "#1f0815",
+    "codeForeground": "#a5b4fc",
+    "sidebar": "#100c18",
+    "card": "#241a32",
+    "homeGlow": "#f9a8d442",
+    "border": "#f9a8d424",
+    "cardBorder": "#fde68a34",
+    "link": "#c4b5fd",
+    "success": "#86efac",
+    "warning": "#fde68a",
+    "error": "#fb7185",
+    "sidebarStrong": "#09060e",
+    "cardStrong": "#1d1528",
+    "borderStrong": "#f9a8d448",
+    "cardBorderStrong": "#fde68a52"
+  },
+  "syntax": {
+    "comment": "#a08fb4",
+    "punctuation": "#d6c8e3",
+    "property": "#c4b5fd",
+    "deleted": "#fb7185",
+    "inserted": "#86efac",
+    "tag": "#f9a8d4",
+    "constant": "#fde68a",
+    "number": "#fde68a",
+    "string": "#86efac",
+    "attrName": "#fde68a",
+    "builtin": "#a5b4fc",
+    "operator": "#f9a8d4",
+    "variable": "#faf5fa",
+    "attrValue": "#86efac",
+    "keyword": "#c4b5fd",
+    "function": "#f9a8d4",
+    "className": "#fef3c7",
+    "regex": "#c4b5fd"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/15-wr-crystal-rose.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/15-wr-crystal-rose-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

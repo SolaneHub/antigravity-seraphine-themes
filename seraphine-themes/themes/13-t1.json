@@ -1,0 +1,58 @@
+// 🏆 T1 [PC] — Official T1 Worlds Splash Art (Seraphine_68)
+{
+  "id": "13-t1",
+  "label": "🏆 T1",
+  "mode": "dark",
+  "seeds": {
+    "background": "#170e10",
+    "foreground": "#faf3ef",
+    "primary": "#f87171",
+    "primaryForeground": "#1d0505",
+    "codeForeground": "#fcd34d",
+    "sidebar": "#0f0809",
+    "card": "#251618",
+    "homeGlow": "#dc262642",
+    "border": "#f8717124",
+    "cardBorder": "#fcd34d34",
+    "link": "#fca5a5",
+    "success": "#86efac",
+    "warning": "#fde047",
+    "error": "#ff6b6b",
+    "sidebarStrong": "#080404",
+    "cardStrong": "#1d1113",
+    "borderStrong": "#f8717148",
+    "cardBorderStrong": "#fcd34d52"
+  },
+  "syntax": {
+    "comment": "#aa898c",
+    "punctuation": "#dac1c2",
+    "property": "#fca5a5",
+    "deleted": "#ff6b6b",
+    "inserted": "#86efac",
+    "tag": "#f87171",
+    "constant": "#fde047",
+    "number": "#fdba74",
+    "string": "#86efac",
+    "attrName": "#fde047",
+    "builtin": "#fcd34d",
+    "operator": "#f87171",
+    "variable": "#faf3ef",
+    "attrValue": "#86efac",
+    "keyword": "#f87171",
+    "function": "#fcd34d",
+    "className": "#f8f1eb",
+    "regex": "#fca5a5"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/13-t1.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/13-t1-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

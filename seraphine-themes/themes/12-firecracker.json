@@ -1,0 +1,58 @@
+// 🧨 Firecracker [PC] — Official Firecracker Splash Art (Seraphine_59)
+{
+  "id": "12-firecracker",
+  "label": "🧨 Firecracker",
+  "mode": "dark",
+  "seeds": {
+    "background": "#161022",
+    "foreground": "#fff5f2",
+    "primary": "#ff5c8a",
+    "primaryForeground": "#1f050e",
+    "codeForeground": "#5eead4",
+    "sidebar": "#0e0a18",
+    "card": "#24172e",
+    "homeGlow": "#ff5c8a42",
+    "border": "#ff5c8a24",
+    "cardBorder": "#fde04734",
+    "link": "#fde047",
+    "success": "#5eead4",
+    "warning": "#fde047",
+    "error": "#ff7085",
+    "sidebarStrong": "#08050f",
+    "cardStrong": "#1d1226",
+    "borderStrong": "#ff5c8a48",
+    "cardBorderStrong": "#fde04752"
+  },
+  "syntax": {
+    "comment": "#9b8db3",
+    "punctuation": "#cfc4e0",
+    "property": "#fde047",
+    "deleted": "#ff7085",
+    "inserted": "#5eead4",
+    "tag": "#ff5c8a",
+    "constant": "#fde047",
+    "number": "#fdba74",
+    "string": "#5eead4",
+    "attrName": "#fde047",
+    "builtin": "#5eead4",
+    "operator": "#ff5c8a",
+    "variable": "#fff5f2",
+    "attrValue": "#5eead4",
+    "keyword": "#c084fc",
+    "function": "#fde047",
+    "className": "#fed7aa",
+    "regex": "#fde047"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/12-firecracker.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/12-firecracker-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

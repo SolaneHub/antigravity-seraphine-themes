@@ -1,0 +1,58 @@
+// ✨ Prestige Petals · WR [Light · Wild Rift]
+{
+  "id": "19-wr-prestige-petals",
+  "label": "✨ Prestige Petals · WR",
+  "mode": "light",
+  "seeds": {
+    "background": "#e2e8eb",
+    "foreground": "#132533",
+    "primary": "#0d655f",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#1c4cd4",
+    "sidebar": "#d8dde0",
+    "card": "#ebf0f3",
+    "homeGlow": "#2dd4bf24",
+    "border": "#0d948828",
+    "cardBorder": "#ca8a0432",
+    "link": "#824b0e",
+    "success": "#03674b",
+    "warning": "#824b0e",
+    "error": "#b31138",
+    "sidebarStrong": "#d0d5d8",
+    "cardStrong": "#eff4f7",
+    "borderStrong": "#0d94884c",
+    "cardBorderStrong": "#ca8a0452"
+  },
+  "syntax": {
+    "comment": "#4d687b",
+    "punctuation": "#3e5566",
+    "property": "#824b0e",
+    "deleted": "#b31138",
+    "inserted": "#03674b",
+    "tag": "#0d655f",
+    "constant": "#824b0e",
+    "number": "#875206",
+    "string": "#03674b",
+    "attrName": "#824b0e",
+    "builtin": "#1c4cd4",
+    "operator": "#0d655f",
+    "variable": "#132533",
+    "attrValue": "#03674b",
+    "keyword": "#6d28d9",
+    "function": "#1d4ed8",
+    "className": "#854d0e",
+    "regex": "#824b0e"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/19-wr-prestige-petals.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/19-wr-prestige-petals-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

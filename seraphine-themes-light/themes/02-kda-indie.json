@@ -1,0 +1,58 @@
+// 🎧 K/DA Indie [Light · PC]
+{
+  "id": "02-kda-indie",
+  "label": "🎧 K/DA Indie",
+  "mode": "light",
+  "seeds": {
+    "background": "#ebe5e7",
+    "foreground": "#2d1924",
+    "primary": "#9e2b5b",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#0d635c",
+    "sidebar": "#e1dbdd",
+    "card": "#f4eef0",
+    "homeGlow": "#eb7a9e24",
+    "border": "#be387028",
+    "cardBorder": "#d9770632",
+    "link": "#9d174d",
+    "success": "#036549",
+    "warning": "#92400e",
+    "error": "#af1137",
+    "sidebarStrong": "#d8d3d5",
+    "cardStrong": "#f8f2f4",
+    "borderStrong": "#be38704c",
+    "cardBorderStrong": "#d9770652"
+  },
+  "syntax": {
+    "comment": "#755c6a",
+    "punctuation": "#5e4755",
+    "property": "#9d174d",
+    "deleted": "#af1137",
+    "inserted": "#036549",
+    "tag": "#9e2b5b",
+    "constant": "#92400e",
+    "number": "#974608",
+    "string": "#036549",
+    "attrName": "#92400e",
+    "builtin": "#0d635c",
+    "operator": "#9e2b5b",
+    "variable": "#2d1924",
+    "attrValue": "#036549",
+    "keyword": "#6d28d9",
+    "function": "#036397",
+    "className": "#92400e",
+    "regex": "#9d174d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/02-kda-indie.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/02-kda-indie-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

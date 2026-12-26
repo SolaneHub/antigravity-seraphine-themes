@@ -1,0 +1,12 @@
+{
+  "name": "seraphine-themes-light",
+  "displayName": "Seraphine Themes Light",
+  "version": "1.0.0",
+  "description": "Paired Light-mode collection of 20 official League of Legends Seraphine themes (14 PC + 6 Wild Rift exclusives) matching Seraphine Themes Dark, with native 4K–8K Home splash art and animated watercolor Chat constellations.",
+  "logo": "assets/logo.png",
+  "suggestedPrompts": [
+    "Adjust Home or Chat wallpaper opacity for a Light Seraphine theme",
+    "Tune contrast or accent colors for one of the Light Seraphine skins",
+    "Add a newly released Seraphine skin to both Dark and Light packs"
+  ]
+}

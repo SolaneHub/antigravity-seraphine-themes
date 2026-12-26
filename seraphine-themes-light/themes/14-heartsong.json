@@ -1,0 +1,58 @@
+// 💜 Heartsong [Light · PC]
+{
+  "id": "14-heartsong",
+  "label": "💜 Heartsong",
+  "mode": "light",
+  "seeds": {
+    "background": "#e7e6ee",
+    "foreground": "#1c1938",
+    "primary": "#6d28d9",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#0c6179",
+    "sidebar": "#dcdce3",
+    "card": "#f0eff7",
+    "homeGlow": "#a78bfa24",
+    "border": "#7c3aed28",
+    "cardBorder": "#0891b232",
+    "link": "#9d174d",
+    "success": "#03674b",
+    "warning": "#92400e",
+    "error": "#af1137",
+    "sidebarStrong": "#d4d3da",
+    "cardStrong": "#f3f2fa",
+    "borderStrong": "#7c3aed4c",
+    "cardBorderStrong": "#0891b252"
+  },
+  "syntax": {
+    "comment": "#5d5982",
+    "punctuation": "#494569",
+    "property": "#9d174d",
+    "deleted": "#af1137",
+    "inserted": "#03674b",
+    "tag": "#6d28d9",
+    "constant": "#92400e",
+    "number": "#9b4708",
+    "string": "#03674b",
+    "attrName": "#92400e",
+    "builtin": "#0c6179",
+    "operator": "#6d28d9",
+    "variable": "#1c1938",
+    "attrValue": "#03674b",
+    "keyword": "#6d28d9",
+    "function": "#036397",
+    "className": "#854d0e",
+    "regex": "#9d174d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/14-heartsong.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/14-heartsong-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

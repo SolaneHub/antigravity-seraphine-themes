@@ -1,0 +1,58 @@
+// 💎 K/DA Superstar [PC] — Official K/DA ALL OUT Superstar Splash Art (Seraphine_3)
+{
+  "id": "04-kda-superstar",
+  "label": "💎 K/DA Superstar",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0d0c1c",
+    "foreground": "#f4f1ff",
+    "primary": "#ff4fb8",
+    "primaryForeground": "#170512",
+    "codeForeground": "#67e8f9",
+    "sidebar": "#080712",
+    "card": "#19132e",
+    "homeGlow": "#a855f742",
+    "border": "#c084fc24",
+    "cardBorder": "#67e8f934",
+    "link": "#67e8f9",
+    "success": "#6ee7b7",
+    "warning": "#fde047",
+    "error": "#fb7185",
+    "sidebarStrong": "#05040b",
+    "cardStrong": "#140f25",
+    "borderStrong": "#c084fc48",
+    "cardBorderStrong": "#67e8f952"
+  },
+  "syntax": {
+    "comment": "#8f84b8",
+    "punctuation": "#c7bfe8",
+    "property": "#67e8f9",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#ff4fb8",
+    "constant": "#fde047",
+    "number": "#f0abfc",
+    "string": "#6ee7b7",
+    "attrName": "#fde047",
+    "builtin": "#67e8f9",
+    "operator": "#ff4fb8",
+    "variable": "#f4f1ff",
+    "attrValue": "#6ee7b7",
+    "keyword": "#c084fc",
+    "function": "#67e8f9",
+    "className": "#fef08a",
+    "regex": "#67e8f9"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/04-kda-superstar.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/04-kda-superstar-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

@@ -1,0 +1,58 @@
+// 🔥 Graceful Phoenix [PC] — Official Graceful Phoenix Splash Art (Seraphine_4)
+{
+  "id": "05-graceful-phoenix",
+  "label": "🔥 Graceful Phoenix",
+  "mode": "dark",
+  "seeds": {
+    "background": "#191210",
+    "foreground": "#fbf4ec",
+    "primary": "#f5a65b",
+    "primaryForeground": "#1e0f04",
+    "codeForeground": "#7ee0b8",
+    "sidebar": "#110c0b",
+    "card": "#261b16",
+    "homeGlow": "#f5a65b42",
+    "border": "#f5a65b24",
+    "cardBorder": "#6ee7b734",
+    "link": "#fbbf24",
+    "success": "#6ee7b7",
+    "warning": "#fde047",
+    "error": "#fb7185",
+    "sidebarStrong": "#0b0706",
+    "cardStrong": "#1f1612",
+    "borderStrong": "#f5a65b48",
+    "cardBorderStrong": "#6ee7b752"
+  },
+  "syntax": {
+    "comment": "#a99186",
+    "punctuation": "#dcc8be",
+    "property": "#fbbf24",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#f5a65b",
+    "constant": "#fde047",
+    "number": "#fdba74",
+    "string": "#6ee7b7",
+    "attrName": "#fde047",
+    "builtin": "#7ee0b8",
+    "operator": "#f5a65b",
+    "variable": "#fbf4ec",
+    "attrValue": "#6ee7b7",
+    "keyword": "#f5a65b",
+    "function": "#7dd3fc",
+    "className": "#fde68a",
+    "regex": "#fbbf24"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/05-graceful-phoenix.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/05-graceful-phoenix-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

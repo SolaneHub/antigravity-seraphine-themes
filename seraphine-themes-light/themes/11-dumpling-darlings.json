@@ -1,0 +1,58 @@
+// 🍓 Dumpling Darlings [Light · PC]
+{
+  "id": "11-dumpling-darlings",
+  "label": "🍓 Dumpling Darlings",
+  "mode": "light",
+  "seeds": {
+    "background": "#ede5e6",
+    "foreground": "#301820",
+    "primary": "#af1137",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#92400e",
+    "sidebar": "#e2dbdc",
+    "card": "#f6eeef",
+    "homeGlow": "#fb718524",
+    "border": "#e11d4828",
+    "cardBorder": "#d9770632",
+    "link": "#9d174d",
+    "success": "#116631",
+    "warning": "#92400e",
+    "error": "#9f1239",
+    "sidebarStrong": "#d9d2d3",
+    "cardStrong": "#f9f1f2",
+    "borderStrong": "#e11d484c",
+    "cardBorderStrong": "#d9770652"
+  },
+  "syntax": {
+    "comment": "#785862",
+    "punctuation": "#61444e",
+    "property": "#9d174d",
+    "deleted": "#9f1239",
+    "inserted": "#116631",
+    "tag": "#af1137",
+    "constant": "#92400e",
+    "number": "#a7380a",
+    "string": "#116631",
+    "attrName": "#92400e",
+    "builtin": "#92400e",
+    "operator": "#af1137",
+    "variable": "#301820",
+    "attrValue": "#116631",
+    "keyword": "#b61759",
+    "function": "#92400e",
+    "className": "#9f1239",
+    "regex": "#9d174d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/11-dumpling-darlings.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/11-dumpling-darlings-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

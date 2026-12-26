@@ -1,0 +1,58 @@
+// 🐚 Prestige Ocean Song [PC] — Official Prestige Ocean Song Splash Art (Seraphine_15)
+{
+  "id": "07-prestige-ocean-song",
+  "label": "🐚 Prestige Ocean Song",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0a1624",
+    "foreground": "#f3f8fc",
+    "primary": "#f9a8c4",
+    "primaryForeground": "#1e0914",
+    "codeForeground": "#67e8f9",
+    "sidebar": "#060f19",
+    "card": "#142235",
+    "homeGlow": "#67e8f942",
+    "border": "#67e8f924",
+    "cardBorder": "#f5e6a834",
+    "link": "#93c5fd",
+    "success": "#6ee7b7",
+    "warning": "#f5e6a8",
+    "error": "#fda4af",
+    "sidebarStrong": "#03080e",
+    "cardStrong": "#0f1b2b",
+    "borderStrong": "#67e8f948",
+    "cardBorderStrong": "#f5e6a852"
+  },
+  "syntax": {
+    "comment": "#7e9db8",
+    "punctuation": "#b9d1e3",
+    "property": "#93c5fd",
+    "deleted": "#fda4af",
+    "inserted": "#6ee7b7",
+    "tag": "#f9a8c4",
+    "constant": "#f5e6a8",
+    "number": "#fde68a",
+    "string": "#6ee7b7",
+    "attrName": "#f5e6a8",
+    "builtin": "#67e8f9",
+    "operator": "#f9a8c4",
+    "variable": "#f3f8fc",
+    "attrValue": "#6ee7b7",
+    "keyword": "#c4b5fd",
+    "function": "#7dd3fc",
+    "className": "#f5e6a8",
+    "regex": "#93c5fd"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/07-prestige-ocean-song.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/07-prestige-ocean-song-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

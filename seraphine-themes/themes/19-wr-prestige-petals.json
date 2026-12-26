@@ -1,0 +1,58 @@
+// ✨ Prestige Petals · WR [Wild Rift] — Official Wild Rift Prestige Petals of Spring Splash Art
+{
+  "id": "19-wr-prestige-petals",
+  "label": "✨ Prestige Petals · WR",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0a1622",
+    "foreground": "#f2faff",
+    "primary": "#5eead4",
+    "primaryForeground": "#031a17",
+    "codeForeground": "#93c5fd",
+    "sidebar": "#060f19",
+    "card": "#142434",
+    "homeGlow": "#38bdf842",
+    "border": "#5eead424",
+    "cardBorder": "#fde68a34",
+    "link": "#fde68a",
+    "success": "#6ee7b7",
+    "warning": "#fde68a",
+    "error": "#fda4af",
+    "sidebarStrong": "#03080e",
+    "cardStrong": "#101d2b",
+    "borderStrong": "#5eead448",
+    "cardBorderStrong": "#fde68a52"
+  },
+  "syntax": {
+    "comment": "#7d9fb8",
+    "punctuation": "#b8d0e3",
+    "property": "#fde68a",
+    "deleted": "#fda4af",
+    "inserted": "#6ee7b7",
+    "tag": "#5eead4",
+    "constant": "#fde68a",
+    "number": "#fde68a",
+    "string": "#6ee7b7",
+    "attrName": "#fde68a",
+    "builtin": "#93c5fd",
+    "operator": "#5eead4",
+    "variable": "#f2faff",
+    "attrValue": "#6ee7b7",
+    "keyword": "#c4b5fd",
+    "function": "#60a5fa",
+    "className": "#fef3c7",
+    "regex": "#fde68a"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/19-wr-prestige-petals.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/19-wr-prestige-petals-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

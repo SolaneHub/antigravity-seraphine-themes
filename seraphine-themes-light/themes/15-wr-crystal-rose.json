@@ -1,0 +1,58 @@
+// 🌹 Crystal Rose · WR [Light · Wild Rift]
+{
+  "id": "15-wr-crystal-rose",
+  "label": "🌹 Crystal Rose · WR",
+  "mode": "light",
+  "seeds": {
+    "background": "#ebe5e9",
+    "foreground": "#2b182a",
+    "primary": "#9d174d",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#4338ca",
+    "sidebar": "#e1dbdf",
+    "card": "#f4eef2",
+    "homeGlow": "#f9a8d424",
+    "border": "#db277728",
+    "cardBorder": "#ca8a0432",
+    "link": "#6d28d9",
+    "success": "#116631",
+    "warning": "#824b0e",
+    "error": "#af1137",
+    "sidebarStrong": "#d8d2d6",
+    "cardStrong": "#f7f2f6",
+    "borderStrong": "#db27774c",
+    "cardBorderStrong": "#ca8a0452"
+  },
+  "syntax": {
+    "comment": "#6e5770",
+    "punctuation": "#58445a",
+    "property": "#6d28d9",
+    "deleted": "#af1137",
+    "inserted": "#116631",
+    "tag": "#9d174d",
+    "constant": "#824b0e",
+    "number": "#875206",
+    "string": "#116631",
+    "attrName": "#824b0e",
+    "builtin": "#4338ca",
+    "operator": "#9d174d",
+    "variable": "#2b182a",
+    "attrValue": "#116631",
+    "keyword": "#6d28d9",
+    "function": "#9d174d",
+    "className": "#854d0e",
+    "regex": "#6d28d9"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/15-wr-crystal-rose.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/15-wr-crystal-rose-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

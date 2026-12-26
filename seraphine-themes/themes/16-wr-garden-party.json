@@ -1,0 +1,58 @@
+// 🎪 Garden Party · WR [Wild Rift] — Official Wild Rift Garden Party Splash Art
+{
+  "id": "16-wr-garden-party",
+  "label": "🎪 Garden Party · WR",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c1824",
+    "foreground": "#f4fbff",
+    "primary": "#fb923c",
+    "primaryForeground": "#1f0d02",
+    "codeForeground": "#7dd3fc",
+    "sidebar": "#071019",
+    "card": "#162634",
+    "homeGlow": "#bef26442",
+    "border": "#bef26424",
+    "cardBorder": "#7dd3fc34",
+    "link": "#bef264",
+    "success": "#86efac",
+    "warning": "#fde047",
+    "error": "#fb7185",
+    "sidebarStrong": "#040a10",
+    "cardStrong": "#111e2b",
+    "borderStrong": "#bef26448",
+    "cardBorderStrong": "#7dd3fc52"
+  },
+  "syntax": {
+    "comment": "#80a0b5",
+    "punctuation": "#b9d3e3",
+    "property": "#bef264",
+    "deleted": "#fb7185",
+    "inserted": "#86efac",
+    "tag": "#fb923c",
+    "constant": "#fde047",
+    "number": "#fdba74",
+    "string": "#86efac",
+    "attrName": "#fde047",
+    "builtin": "#7dd3fc",
+    "operator": "#fb923c",
+    "variable": "#f4fbff",
+    "attrValue": "#86efac",
+    "keyword": "#7dd3fc",
+    "function": "#fde047",
+    "className": "#fed7aa",
+    "regex": "#bef264"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/16-wr-garden-party.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/16-wr-garden-party-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

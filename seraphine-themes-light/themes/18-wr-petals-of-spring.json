@@ -1,0 +1,58 @@
+// 🌸 Petals of Spring · WR [Light · Wild Rift]
+{
+  "id": "18-wr-petals-of-spring",
+  "label": "🌸 Petals of Spring · WR",
+  "mode": "light",
+  "seeds": {
+    "background": "#ece5e6",
+    "foreground": "#28172e",
+    "primary": "#9f350a",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#92400e",
+    "sidebar": "#e2dbdc",
+    "card": "#f5eeef",
+    "homeGlow": "#fb923c24",
+    "border": "#ea580c28",
+    "cardBorder": "#d9770632",
+    "link": "#9d174d",
+    "success": "#116631",
+    "warning": "#92400e",
+    "error": "#af1137",
+    "sidebarStrong": "#d9d2d3",
+    "cardStrong": "#f8f2f3",
+    "borderStrong": "#ea580c4c",
+    "cardBorderStrong": "#d9770652"
+  },
+  "syntax": {
+    "comment": "#6e5a74",
+    "punctuation": "#58475e",
+    "property": "#9d174d",
+    "deleted": "#af1137",
+    "inserted": "#116631",
+    "tag": "#9f350a",
+    "constant": "#92400e",
+    "number": "#974608",
+    "string": "#116631",
+    "attrName": "#92400e",
+    "builtin": "#92400e",
+    "operator": "#9f350a",
+    "variable": "#28172e",
+    "attrValue": "#116631",
+    "keyword": "#6d28d9",
+    "function": "#a7380a",
+    "className": "#9d174d",
+    "regex": "#9d174d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/18-wr-petals-of-spring.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/18-wr-petals-of-spring-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

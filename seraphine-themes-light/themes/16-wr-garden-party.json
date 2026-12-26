@@ -1,0 +1,58 @@
+// 🎪 Garden Party · WR [Light · Wild Rift]
+{
+  "id": "16-wr-garden-party",
+  "label": "🎪 Garden Party · WR",
+  "mode": "light",
+  "seeds": {
+    "background": "#e2e8eb",
+    "foreground": "#142733",
+    "primary": "#9f350a",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#035e91",
+    "sidebar": "#d8dde0",
+    "card": "#ebf0f3",
+    "homeGlow": "#84cc1624",
+    "border": "#65a30d28",
+    "cardBorder": "#0284c732",
+    "link": "#3f6212",
+    "success": "#116631",
+    "warning": "#824b0e",
+    "error": "#b31138",
+    "sidebarStrong": "#d0d5d8",
+    "cardStrong": "#eff4f7",
+    "borderStrong": "#65a30d4c",
+    "cardBorderStrong": "#0284c752"
+  },
+  "syntax": {
+    "comment": "#4d6879",
+    "punctuation": "#3e5666",
+    "property": "#3f6212",
+    "deleted": "#b31138",
+    "inserted": "#116631",
+    "tag": "#9f350a",
+    "constant": "#824b0e",
+    "number": "#a7380a",
+    "string": "#116631",
+    "attrName": "#824b0e",
+    "builtin": "#035e91",
+    "operator": "#9f350a",
+    "variable": "#142733",
+    "attrValue": "#116631",
+    "keyword": "#036397",
+    "function": "#41680d",
+    "className": "#9a3412",
+    "regex": "#3f6212"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/16-wr-garden-party.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/16-wr-garden-party-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

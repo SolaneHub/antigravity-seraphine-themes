@@ -1,0 +1,58 @@
+// 💜 Heartsong [PC] — Official Heartsong Splash Art (Seraphine_69)
+{
+  "id": "14-heartsong",
+  "label": "💜 Heartsong",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0f0f26",
+    "foreground": "#f6f3ff",
+    "primary": "#c4b5fd",
+    "primaryForeground": "#140c2b",
+    "codeForeground": "#67e8f9",
+    "sidebar": "#09091a",
+    "card": "#1d1838",
+    "homeGlow": "#a78bfa42",
+    "border": "#c4b5fd24",
+    "cardBorder": "#67e8f934",
+    "link": "#f9a8d4",
+    "success": "#6ee7b7",
+    "warning": "#fde68a",
+    "error": "#fb7185",
+    "sidebarStrong": "#05050f",
+    "cardStrong": "#17132e",
+    "borderStrong": "#c4b5fd48",
+    "cardBorderStrong": "#67e8f952"
+  },
+  "syntax": {
+    "comment": "#908cba",
+    "punctuation": "#c7c4e6",
+    "property": "#f9a8d4",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#c4b5fd",
+    "constant": "#fde68a",
+    "number": "#fde68a",
+    "string": "#6ee7b7",
+    "attrName": "#fde68a",
+    "builtin": "#67e8f9",
+    "operator": "#c4b5fd",
+    "variable": "#f6f3ff",
+    "attrValue": "#6ee7b7",
+    "keyword": "#c4b5fd",
+    "function": "#7dd3fc",
+    "className": "#fde68a",
+    "regex": "#f9a8d4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/14-heartsong.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/14-heartsong-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

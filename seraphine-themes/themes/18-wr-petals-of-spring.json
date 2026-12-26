@@ -1,0 +1,58 @@
+// 🌸 Petals of Spring · WR [Wild Rift] — Official Wild Rift Petals of Spring Splash Art
+{
+  "id": "18-wr-petals-of-spring",
+  "label": "🌸 Petals of Spring · WR",
+  "mode": "dark",
+  "seeds": {
+    "background": "#131024",
+    "foreground": "#fff5f7",
+    "primary": "#ff7a59",
+    "primaryForeground": "#1f0803",
+    "codeForeground": "#fcd34d",
+    "sidebar": "#0c0a1a",
+    "card": "#221830",
+    "homeGlow": "#ff7a5942",
+    "border": "#ff7a5924",
+    "cardBorder": "#fcd34d34",
+    "link": "#f9a8d4",
+    "success": "#86efac",
+    "warning": "#fde047",
+    "error": "#fb7185",
+    "sidebarStrong": "#070510",
+    "cardStrong": "#1b1326",
+    "borderStrong": "#ff7a5948",
+    "cardBorderStrong": "#fcd34d52"
+  },
+  "syntax": {
+    "comment": "#988cb7",
+    "punctuation": "#cfc6e6",
+    "property": "#f9a8d4",
+    "deleted": "#fb7185",
+    "inserted": "#86efac",
+    "tag": "#ff7a59",
+    "constant": "#fde047",
+    "number": "#fdba74",
+    "string": "#86efac",
+    "attrName": "#fde047",
+    "builtin": "#fcd34d",
+    "operator": "#ff7a59",
+    "variable": "#fff5f7",
+    "attrValue": "#86efac",
+    "keyword": "#c4b5fd",
+    "function": "#ff8f70",
+    "className": "#ffe4e6",
+    "regex": "#f9a8d4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/18-wr-petals-of-spring.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/18-wr-petals-of-spring-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

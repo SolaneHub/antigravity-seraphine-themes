@@ -1,0 +1,58 @@
+// 🎤 Classic [PC] — Official Classic Splash Art (Seraphine_0)
+{
+  "id": "01-classic",
+  "label": "🎤 Classic",
+  "mode": "dark",
+  "seeds": {
+    "background": "#111126",
+    "foreground": "#f6f0fa",
+    "primary": "#f472b6",
+    "primaryForeground": "#1c0816",
+    "codeForeground": "#7dd3fc",
+    "sidebar": "#0b0c1f",
+    "card": "#1c1733",
+    "homeGlow": "#f472b642",
+    "border": "#f472b624",
+    "cardBorder": "#f5d08a34",
+    "link": "#f9a8d4",
+    "success": "#6ee7d0",
+    "warning": "#f8d58a",
+    "error": "#fb7185",
+    "sidebarStrong": "#070814",
+    "cardStrong": "#17122b",
+    "borderStrong": "#f472b648",
+    "cardBorderStrong": "#f5d08a52"
+  },
+  "syntax": {
+    "comment": "#948ab8",
+    "punctuation": "#c8bfd9",
+    "property": "#f9a8d4",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7d0",
+    "tag": "#f472b6",
+    "constant": "#f8d58a",
+    "number": "#f7b686",
+    "string": "#6ee7d0",
+    "attrName": "#f8d58a",
+    "builtin": "#7dd3fc",
+    "operator": "#f472b6",
+    "variable": "#f6f0fa",
+    "attrValue": "#6ee7d0",
+    "keyword": "#c4b5fd",
+    "function": "#7dd3fc",
+    "className": "#fce5b2",
+    "regex": "#f9a8d4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/01-classic.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/01-classic-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

@@ -1,0 +1,58 @@
+// ⭐ Star Guardian [Light · PC]
+{
+  "id": "08-star-guardian",
+  "label": "⭐ Star Guardian",
+  "mode": "light",
+  "seeds": {
+    "background": "#ece5e9",
+    "foreground": "#2b1736",
+    "primary": "#ab1654",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#0d655f",
+    "sidebar": "#e1dbdf",
+    "card": "#f5eef2",
+    "homeGlow": "#fb718524",
+    "border": "#db277728",
+    "cardBorder": "#d9770632",
+    "link": "#9d174d",
+    "success": "#03674b",
+    "warning": "#92400e",
+    "error": "#af1137",
+    "sidebarStrong": "#d9d2d6",
+    "cardStrong": "#f8f1f5",
+    "borderStrong": "#db27774c",
+    "cardBorderStrong": "#d9770652"
+  },
+  "syntax": {
+    "comment": "#6e577e",
+    "punctuation": "#574466",
+    "property": "#9d174d",
+    "deleted": "#af1137",
+    "inserted": "#03674b",
+    "tag": "#ab1654",
+    "constant": "#92400e",
+    "number": "#9b4708",
+    "string": "#03674b",
+    "attrName": "#92400e",
+    "builtin": "#0d655f",
+    "operator": "#ab1654",
+    "variable": "#2b1736",
+    "attrValue": "#03674b",
+    "keyword": "#7235da",
+    "function": "#036397",
+    "className": "#9d174d",
+    "regex": "#9d174d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/08-star-guardian.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/08-star-guardian-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

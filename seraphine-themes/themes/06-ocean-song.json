@@ -1,0 +1,58 @@
+// 🌊 Ocean Song [PC] — Official Ocean Song Splash Art (Seraphine_14)
+{
+  "id": "06-ocean-song",
+  "label": "🌊 Ocean Song",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0c1b26",
+    "foreground": "#f2faff",
+    "primary": "#ff6b9d",
+    "primaryForeground": "#1e0712",
+    "codeForeground": "#5eead4",
+    "sidebar": "#07121b",
+    "card": "#142636",
+    "homeGlow": "#38bdf842",
+    "border": "#5eead424",
+    "cardBorder": "#ff6b9d34",
+    "link": "#7dd3fc",
+    "success": "#6ee7b7",
+    "warning": "#fde047",
+    "error": "#fb7185",
+    "sidebarStrong": "#040b11",
+    "cardStrong": "#101f2b",
+    "borderStrong": "#5eead448",
+    "cardBorderStrong": "#ff6b9d52"
+  },
+  "syntax": {
+    "comment": "#7fa4ba",
+    "punctuation": "#b8d5e5",
+    "property": "#7dd3fc",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#ff6b9d",
+    "constant": "#fde047",
+    "number": "#fdba74",
+    "string": "#6ee7b7",
+    "attrName": "#fde047",
+    "builtin": "#5eead4",
+    "operator": "#ff6b9d",
+    "variable": "#f2faff",
+    "attrValue": "#6ee7b7",
+    "keyword": "#7dd3fc",
+    "function": "#fde047",
+    "className": "#fed7aa",
+    "regex": "#7dd3fc"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/06-ocean-song.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/06-ocean-song-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

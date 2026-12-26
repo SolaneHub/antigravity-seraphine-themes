@@ -1,0 +1,58 @@
+// 🧨 Firecracker [Light · PC]
+{
+  "id": "12-firecracker",
+  "label": "🧨 Firecracker",
+  "mode": "light",
+  "seeds": {
+    "background": "#ece5e7",
+    "foreground": "#28162c",
+    "primary": "#af1137",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#0d635c",
+    "sidebar": "#e1dbdd",
+    "card": "#f5eef0",
+    "homeGlow": "#f43f5e24",
+    "border": "#e11d4828",
+    "cardBorder": "#d9770632",
+    "link": "#92400e",
+    "success": "#0d635c",
+    "warning": "#92400e",
+    "error": "#9f1239",
+    "sidebarStrong": "#d9d2d4",
+    "cardStrong": "#f8f2f4",
+    "borderStrong": "#e11d484c",
+    "cardBorderStrong": "#d9770652"
+  },
+  "syntax": {
+    "comment": "#6e5773",
+    "punctuation": "#57445c",
+    "property": "#92400e",
+    "deleted": "#9f1239",
+    "inserted": "#0d635c",
+    "tag": "#af1137",
+    "constant": "#92400e",
+    "number": "#a7380a",
+    "string": "#0d635c",
+    "attrName": "#92400e",
+    "builtin": "#0d635c",
+    "operator": "#af1137",
+    "variable": "#28162c",
+    "attrValue": "#0d635c",
+    "keyword": "#7e22ce",
+    "function": "#0d6a63",
+    "className": "#9a3412",
+    "regex": "#92400e"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/12-firecracker.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/12-firecracker-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

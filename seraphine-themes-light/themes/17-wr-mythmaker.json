@@ -1,0 +1,58 @@
+// 🏮 Mythmaker · WR [Light · Wild Rift]
+{
+  "id": "17-wr-mythmaker",
+  "label": "🏮 Mythmaker · WR",
+  "mode": "light",
+  "seeds": {
+    "background": "#ede5e3",
+    "foreground": "#301614",
+    "primary": "#ae1a1a",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#92400e",
+    "sidebar": "#e2dbd9",
+    "card": "#f6eeec",
+    "homeGlow": "#ef444424",
+    "border": "#dc262628",
+    "cardBorder": "#d9770632",
+    "link": "#9f1239",
+    "success": "#116631",
+    "warning": "#92400e",
+    "error": "#ae1a1a",
+    "sidebarStrong": "#d9d3d0",
+    "cardStrong": "#f9f2ef",
+    "borderStrong": "#dc26264c",
+    "cardBorderStrong": "#d9770652"
+  },
+  "syntax": {
+    "comment": "#7a5652",
+    "punctuation": "#61423f",
+    "property": "#9f1239",
+    "deleted": "#ae1a1a",
+    "inserted": "#116631",
+    "tag": "#ae1a1a",
+    "constant": "#92400e",
+    "number": "#a7380a",
+    "string": "#116631",
+    "attrName": "#92400e",
+    "builtin": "#92400e",
+    "operator": "#ae1a1a",
+    "variable": "#301614",
+    "attrValue": "#116631",
+    "keyword": "#b91c1c",
+    "function": "#92400e",
+    "className": "#7f1d1d",
+    "regex": "#9f1239"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/17-wr-mythmaker.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/17-wr-mythmaker-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

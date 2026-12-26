@@ -1,0 +1,58 @@
+// 🐚 Prestige Ocean Song [Light · PC]
+{
+  "id": "07-prestige-ocean-song",
+  "label": "🐚 Prestige Ocean Song",
+  "mode": "light",
+  "seeds": {
+    "background": "#e3e8ea",
+    "foreground": "#142333",
+    "primary": "#0c6179",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#1c4cd4",
+    "sidebar": "#d9dde0",
+    "card": "#ecf0f3",
+    "homeGlow": "#67e8f924",
+    "border": "#0891b228",
+    "cardBorder": "#b4530932",
+    "link": "#9d174d",
+    "success": "#0d655f",
+    "warning": "#824b0e",
+    "error": "#b31138",
+    "sidebarStrong": "#d0d5d7",
+    "cardStrong": "#f0f4f7",
+    "borderStrong": "#0891b24c",
+    "cardBorderStrong": "#b4530952"
+  },
+  "syntax": {
+    "comment": "#50677b",
+    "punctuation": "#405569",
+    "property": "#9d174d",
+    "deleted": "#b31138",
+    "inserted": "#0d655f",
+    "tag": "#0c6179",
+    "constant": "#824b0e",
+    "number": "#875206",
+    "string": "#0d655f",
+    "attrName": "#824b0e",
+    "builtin": "#1c4cd4",
+    "operator": "#0c6179",
+    "variable": "#142333",
+    "attrValue": "#0d655f",
+    "keyword": "#6d28d9",
+    "function": "#0c667f",
+    "className": "#854d0e",
+    "regex": "#9d174d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/07-prestige-ocean-song.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/07-prestige-ocean-song-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

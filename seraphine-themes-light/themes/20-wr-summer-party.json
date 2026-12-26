@@ -1,0 +1,58 @@
+// 🫧 Summer Party · WR [Light · Wild Rift]
+{
+  "id": "20-wr-summer-party",
+  "label": "🫧 Summer Party · WR",
+  "mode": "light",
+  "seeds": {
+    "background": "#e5e7ed",
+    "foreground": "#181f38",
+    "primary": "#7e22ce",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#0c6179",
+    "sidebar": "#dbdce2",
+    "card": "#eeeff5",
+    "homeGlow": "#67e8f924",
+    "border": "#0891b228",
+    "cardBorder": "#7e22ce32",
+    "link": "#9d174d",
+    "success": "#03674b",
+    "warning": "#824b0e",
+    "error": "#af1137",
+    "sidebarStrong": "#d3d4da",
+    "cardStrong": "#f2f3f9",
+    "borderStrong": "#0891b24c",
+    "cardBorderStrong": "#7e22ce52"
+  },
+  "syntax": {
+    "comment": "#566180",
+    "punctuation": "#444e69",
+    "property": "#9d174d",
+    "deleted": "#af1137",
+    "inserted": "#03674b",
+    "tag": "#7e22ce",
+    "constant": "#824b0e",
+    "number": "#a7380a",
+    "string": "#03674b",
+    "attrName": "#824b0e",
+    "builtin": "#0c6179",
+    "operator": "#7e22ce",
+    "variable": "#181f38",
+    "attrValue": "#03674b",
+    "keyword": "#7e22ce",
+    "function": "#036397",
+    "className": "#9a3412",
+    "regex": "#9d174d"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/20-wr-summer-party.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/20-wr-summer-party-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

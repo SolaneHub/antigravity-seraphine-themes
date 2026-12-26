@@ -1,0 +1,58 @@
+// ⭐ Star Guardian [PC] — Official Star Guardian Splash Art (Seraphine_34)
+{
+  "id": "08-star-guardian",
+  "label": "⭐ Star Guardian",
+  "mode": "dark",
+  "seeds": {
+    "background": "#150f28",
+    "foreground": "#fff4f7",
+    "primary": "#ff7a99",
+    "primaryForeground": "#1f0811",
+    "codeForeground": "#7ef2d4",
+    "sidebar": "#0e0a1d",
+    "card": "#23173a",
+    "homeGlow": "#ff7a9942",
+    "border": "#ff9eb524",
+    "cardBorder": "#fde68a34",
+    "link": "#fda4af",
+    "success": "#6ee7b7",
+    "warning": "#fde68a",
+    "error": "#ff6b8b",
+    "sidebarStrong": "#080512",
+    "cardStrong": "#1c1230",
+    "borderStrong": "#ff9eb548",
+    "cardBorderStrong": "#fde68a52"
+  },
+  "syntax": {
+    "comment": "#9d8bc4",
+    "punctuation": "#d6c8eb",
+    "property": "#fda4af",
+    "deleted": "#ff6b8b",
+    "inserted": "#6ee7b7",
+    "tag": "#ff7a99",
+    "constant": "#fde68a",
+    "number": "#fdba74",
+    "string": "#6ee7b7",
+    "attrName": "#fde68a",
+    "builtin": "#7ef2d4",
+    "operator": "#ff7a99",
+    "variable": "#fff4f7",
+    "attrValue": "#6ee7b7",
+    "keyword": "#d8b4fe",
+    "function": "#fde68a",
+    "className": "#fbcfe8",
+    "regex": "#fda4af"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/08-star-guardian.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/08-star-guardian-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

@@ -1,0 +1,58 @@
+// 🕊️ Battle Dove [PC] — Official Battle Dove Splash Art (Seraphine_43)
+{
+  "id": "10-battle-dove",
+  "label": "🕊️ Battle Dove",
+  "mode": "dark",
+  "seeds": {
+    "background": "#0f1224",
+    "foreground": "#f3f5ff",
+    "primary": "#c084fc",
+    "primaryForeground": "#140821",
+    "codeForeground": "#67e8f9",
+    "sidebar": "#090b19",
+    "card": "#1b1c36",
+    "homeGlow": "#c084fc42",
+    "border": "#c084fc24",
+    "cardBorder": "#67e8f934",
+    "link": "#f9a8d4",
+    "success": "#6ee7b7",
+    "warning": "#fde68a",
+    "error": "#fb7185",
+    "sidebarStrong": "#05060f",
+    "cardStrong": "#15162b",
+    "borderStrong": "#c084fc48",
+    "cardBorderStrong": "#67e8f952"
+  },
+  "syntax": {
+    "comment": "#8d91bb",
+    "punctuation": "#c4c8e6",
+    "property": "#f9a8d4",
+    "deleted": "#fb7185",
+    "inserted": "#6ee7b7",
+    "tag": "#c084fc",
+    "constant": "#fde68a",
+    "number": "#d8b4fe",
+    "string": "#6ee7b7",
+    "attrName": "#fde68a",
+    "builtin": "#67e8f9",
+    "operator": "#c084fc",
+    "variable": "#f3f5ff",
+    "attrValue": "#6ee7b7",
+    "keyword": "#c084fc",
+    "function": "#7dd3fc",
+    "className": "#e0f2fe",
+    "regex": "#f9a8d4"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/10-battle-dove.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/10-battle-dove-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

@@ -1,0 +1,58 @@
+// 🏮 Mythmaker · WR [Wild Rift] — Official Wild Rift Mythmaker Splash Art
+{
+  "id": "17-wr-mythmaker",
+  "label": "🏮 Mythmaker · WR",
+  "mode": "dark",
+  "seeds": {
+    "background": "#1d0e11",
+    "foreground": "#fff5ee",
+    "primary": "#ff6f61",
+    "primaryForeground": "#210604",
+    "codeForeground": "#fcd34d",
+    "sidebar": "#13080a",
+    "card": "#2b1619",
+    "homeGlow": "#ef444442",
+    "border": "#ff6f6124",
+    "cardBorder": "#fcd34d34",
+    "link": "#fda4af",
+    "success": "#86efac",
+    "warning": "#fde047",
+    "error": "#ff6b6b",
+    "sidebarStrong": "#0b0405",
+    "cardStrong": "#231214",
+    "borderStrong": "#ff6f6148",
+    "cardBorderStrong": "#fcd34d52"
+  },
+  "syntax": {
+    "comment": "#b28a8b",
+    "punctuation": "#e2c2c0",
+    "property": "#fda4af",
+    "deleted": "#ff6b6b",
+    "inserted": "#86efac",
+    "tag": "#ff6f61",
+    "constant": "#fde047",
+    "number": "#fdba74",
+    "string": "#86efac",
+    "attrName": "#fde047",
+    "builtin": "#fcd34d",
+    "operator": "#ff6f61",
+    "variable": "#fff5ee",
+    "attrValue": "#86efac",
+    "keyword": "#ff6f61",
+    "function": "#fcd34d",
+    "className": "#fff5ee",
+    "regex": "#fda4af"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/17-wr-mythmaker.jpg",
+      "rendering": "auto",
+      "opacity": 0.8
+    },
+    "chat": {
+      "src": "assets/17-wr-mythmaker-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

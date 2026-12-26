@@ -1,0 +1,58 @@
+// 🌊 Ocean Song [Light · PC]
+{
+  "id": "06-ocean-song",
+  "label": "🌊 Ocean Song",
+  "mode": "light",
+  "seeds": {
+    "background": "#e2e8eb",
+    "foreground": "#122636",
+    "primary": "#035e91",
+    "primaryForeground": "#f6f3f7",
+    "codeForeground": "#0d655f",
+    "sidebar": "#d7dde0",
+    "card": "#eaf1f4",
+    "homeGlow": "#38bdf824",
+    "border": "#0284c728",
+    "cardBorder": "#db277732",
+    "link": "#ab1654",
+    "success": "#03674b",
+    "warning": "#92400e",
+    "error": "#b31138",
+    "sidebarStrong": "#d0d5d8",
+    "cardStrong": "#eef4f7",
+    "borderStrong": "#0284c74c",
+    "cardBorderStrong": "#db277752"
+  },
+  "syntax": {
+    "comment": "#4c697d",
+    "punctuation": "#3d5669",
+    "property": "#ab1654",
+    "deleted": "#b31138",
+    "inserted": "#03674b",
+    "tag": "#035e91",
+    "constant": "#92400e",
+    "number": "#a7380a",
+    "string": "#03674b",
+    "attrName": "#92400e",
+    "builtin": "#0d655f",
+    "operator": "#035e91",
+    "variable": "#122636",
+    "attrValue": "#03674b",
+    "keyword": "#036397",
+    "function": "#0d6a63",
+    "className": "#9a3412",
+    "regex": "#ab1654"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/hd/06-ocean-song.jpg",
+      "rendering": "auto",
+      "opacity": 0.78
+    },
+    "chat": {
+      "src": "assets/06-ocean-song-chat.svg",
+      "rendering": "auto",
+      "opacity": 0.96
+    }
+  }
+}

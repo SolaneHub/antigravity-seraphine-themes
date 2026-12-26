@@ -26,7 +26,29 @@ See [`seraphine-themes/README.md`](seraphine-themes/README.md) and [`seraphine-t
 
 ## Download & Install
 
-### Option 1 — Quick Download (Recommended)
+### Option 1 — Install with Antigravity (Copy & Paste)
+
+Just paste one of these prompts directly into **Antigravity** and let it handle everything automatically:
+
+**Install Both Packs (Dark + Light — 40 themes):**
+
+```text
+Install both Seraphine theme packs (Dark and Light) from https://github.com/SolaneHub/antigravity-seraphine-themes/releases/latest/download/seraphine-themes-all.zip into my Antigravity global plugins directory (~/.gemini/config/plugins/ on macOS/Linux or %USERPROFILE%\.gemini\config\plugins\ on Windows), remove the temporary zip afterward, verify both plugin.json files are valid, and share the customization:// links so I can apply a theme.
+```
+
+**Install Dark Pack Only (20 themes):**
+
+```text
+Install the Seraphine Dark theme pack from https://github.com/SolaneHub/antigravity-seraphine-themes/releases/latest/download/seraphine-themes-dark.zip into my Antigravity global plugins directory (~/.gemini/config/plugins/ on macOS/Linux or %USERPROFILE%\.gemini\config\plugins\ on Windows), remove the temporary zip afterward, verify plugin.json is valid, and share the customization:// link so I can apply a theme.
+```
+
+**Install Light Pack Only (20 themes):**
+
+```text
+Install the Seraphine Light theme pack from https://github.com/SolaneHub/antigravity-seraphine-themes/releases/latest/download/seraphine-themes-light.zip into my Antigravity global plugins directory (~/.gemini/config/plugins/ on macOS/Linux or %USERPROFILE%\.gemini\config\plugins\ on Windows), remove the temporary zip afterward, verify plugin.json is valid, and share the customization:// link so I can apply a theme.
+```
+
+### Option 2 — Quick Download (Manual)
 
 Download the ready-to-install ZIP archive from the **[Latest Release](https://github.com/SolaneHub/antigravity-seraphine-themes/releases/latest)**:
 
@@ -41,7 +63,7 @@ Extract the downloaded folder(s) into your Antigravity global plugins directory:
 - **macOS / Linux:** `~/.gemini/config/plugins/`
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\`
 
-### Option 2 — Clone with Git
+### Option 3 — Clone with Git
 
 ```bash
 git clone https://github.com/SolaneHub/antigravity-seraphine-themes.git

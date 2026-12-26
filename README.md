@@ -24,12 +24,24 @@ A complete paired collection of **40 League of Legends Seraphine UI themes** for
 
 See [`seraphine-themes/README.md`](seraphine-themes/README.md) and [`seraphine-themes-light/README.md`](seraphine-themes-light/README.md) for full visual galleries, resolutions, and hex palettes.
 
-## Installation
+## Download & Install
 
-Copy either or both plugin folders into your Antigravity global plugins directory:
+### Option 1 — Quick Download (Recommended)
+
+Download the ready-to-install ZIP archive from the **[Latest Release](https://github.com/SolaneHub/antigravity-seraphine-themes/releases/latest)**:
+
+| Package | Contents | Size | Direct Download |
+| :--- | :--- | :---: | :---: |
+| **Dark Pack** | `seraphine-themes/` (20 Dark themes · `v4.0.0`) | ~40 MB | [Download `seraphine-themes-dark.zip`](https://github.com/SolaneHub/antigravity-seraphine-themes/releases/latest/download/seraphine-themes-dark.zip) |
+| **Light Pack** | `seraphine-themes-light/` (20 Light themes · `v1.0.0`) | ~40 MB | [Download `seraphine-themes-light.zip`](https://github.com/SolaneHub/antigravity-seraphine-themes/releases/latest/download/seraphine-themes-light.zip) |
+| **Complete Bundle** | Both Dark & Light packs (40 themes) | ~79 MB | [Download `seraphine-themes-all.zip`](https://github.com/SolaneHub/antigravity-seraphine-themes/releases/latest/download/seraphine-themes-all.zip) |
+
+Extract the downloaded folder(s) into your Antigravity global plugins directory:
 
 - **macOS / Linux:** `~/.gemini/config/plugins/`
 - **Windows:** `%USERPROFILE%\.gemini\config\plugins\`
+
+### Option 2 — Clone with Git
 
 ```bash
 git clone https://github.com/SolaneHub/antigravity-seraphine-themes.git

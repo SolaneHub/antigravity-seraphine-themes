@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/14-heartsong.jpg",
+      "src": "assets/hd/14-heartsong.webp",
       "rendering": "auto",
       "opacity": 0.8
     },
     "chat": {
-      "src": "assets/14-heartsong-chat.svg",
+      "src": "assets/14-heartsong-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/18-wr-petals-of-spring.jpg",
+      "src": "assets/hd/18-wr-petals-of-spring.webp",
       "rendering": "auto",
       "opacity": 0.8
     },
     "chat": {
-      "src": "assets/18-wr-petals-of-spring-chat.svg",
+      "src": "assets/18-wr-petals-of-spring-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

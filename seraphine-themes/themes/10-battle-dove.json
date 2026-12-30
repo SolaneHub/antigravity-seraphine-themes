@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/10-battle-dove.jpg",
+      "src": "assets/hd/10-battle-dove.webp",
       "rendering": "auto",
       "opacity": 0.8
     },
     "chat": {
-      "src": "assets/10-battle-dove-chat.svg",
+      "src": "assets/10-battle-dove-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

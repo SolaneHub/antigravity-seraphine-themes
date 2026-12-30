@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/15-wr-crystal-rose.jpg",
+      "src": "assets/hd/15-wr-crystal-rose.webp",
       "rendering": "auto",
       "opacity": 0.8
     },
     "chat": {
-      "src": "assets/15-wr-crystal-rose-chat.svg",
+      "src": "assets/15-wr-crystal-rose-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

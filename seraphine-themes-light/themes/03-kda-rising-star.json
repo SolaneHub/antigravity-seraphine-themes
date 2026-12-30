@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/03-kda-rising-star.jpg",
+      "src": "assets/hd/03-kda-rising-star.webp",
       "rendering": "auto",
       "opacity": 0.78
     },
     "chat": {
-      "src": "assets/03-kda-rising-star-chat.svg",
+      "src": "assets/03-kda-rising-star-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

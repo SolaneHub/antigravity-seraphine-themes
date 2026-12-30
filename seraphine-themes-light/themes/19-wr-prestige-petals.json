@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/19-wr-prestige-petals.jpg",
+      "src": "assets/hd/19-wr-prestige-petals.webp",
       "rendering": "auto",
       "opacity": 0.78
     },
     "chat": {
-      "src": "assets/19-wr-prestige-petals-chat.svg",
+      "src": "assets/19-wr-prestige-petals-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

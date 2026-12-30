@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/05-graceful-phoenix.jpg",
+      "src": "assets/hd/05-graceful-phoenix.webp",
       "rendering": "auto",
       "opacity": 0.8
     },
     "chat": {
-      "src": "assets/05-graceful-phoenix-chat.svg",
+      "src": "assets/05-graceful-phoenix-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

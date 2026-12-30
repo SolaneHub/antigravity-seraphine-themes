@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/09-faerie-court.jpg",
+      "src": "assets/hd/09-faerie-court.webp",
       "rendering": "auto",
       "opacity": 0.8
     },
     "chat": {
-      "src": "assets/09-faerie-court-chat.svg",
+      "src": "assets/09-faerie-court-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/07-prestige-ocean-song.jpg",
+      "src": "assets/hd/07-prestige-ocean-song.webp",
       "rendering": "auto",
       "opacity": 0.8
     },
     "chat": {
-      "src": "assets/07-prestige-ocean-song-chat.svg",
+      "src": "assets/07-prestige-ocean-song-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

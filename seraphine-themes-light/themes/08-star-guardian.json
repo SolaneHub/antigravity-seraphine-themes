@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/08-star-guardian.jpg",
+      "src": "assets/hd/08-star-guardian.webp",
       "rendering": "auto",
       "opacity": 0.78
     },
     "chat": {
-      "src": "assets/08-star-guardian-chat.svg",
+      "src": "assets/08-star-guardian-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/17-wr-mythmaker.jpg",
+      "src": "assets/hd/17-wr-mythmaker.webp",
       "rendering": "auto",
       "opacity": 0.78
     },
     "chat": {
-      "src": "assets/17-wr-mythmaker-chat.svg",
+      "src": "assets/17-wr-mythmaker-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

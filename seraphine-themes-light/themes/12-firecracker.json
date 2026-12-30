@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/12-firecracker.jpg",
+      "src": "assets/hd/12-firecracker.webp",
       "rendering": "auto",
       "opacity": 0.78
     },
     "chat": {
-      "src": "assets/12-firecracker-chat.svg",
+      "src": "assets/12-firecracker-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

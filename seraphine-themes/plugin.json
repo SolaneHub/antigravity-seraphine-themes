@@ -2,7 +2,7 @@
   "name": "seraphine-themes",
   "displayName": "Seraphine Themes",
   "version": "4.0.0",
-  "description": "Complete dark-mode collection of 20 official League of Legends Seraphine themes (14 PC + 6 Wild Rift exclusives) pairing native 4K\u20138K Home splash art with free-floating, non-repeating animated Chat constellations.",
+  "description": "Complete dark-mode collection of 20 official League of Legends Seraphine themes (14 PC + 6 Wild Rift exclusives) optimized with lightweight 1920px WebP Home splash art and static zero-animation WebP Chat wallpapers for minimal GPU/RAM/CPU usage.",
   "logo": "assets/logo.png",
   "suggestedPrompts": [
     "Adjust Home or Chat wallpaper opacity for a Seraphine skin",

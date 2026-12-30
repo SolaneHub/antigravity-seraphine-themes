@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/02-kda-indie.jpg",
+      "src": "assets/hd/02-kda-indie.webp",
       "rendering": "auto",
       "opacity": 0.78
     },
     "chat": {
-      "src": "assets/02-kda-indie-chat.svg",
+      "src": "assets/02-kda-indie-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

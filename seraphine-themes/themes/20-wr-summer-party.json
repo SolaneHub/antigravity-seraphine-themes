@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/20-wr-summer-party.jpg",
+      "src": "assets/hd/20-wr-summer-party.webp",
       "rendering": "auto",
       "opacity": 0.8
     },
     "chat": {
-      "src": "assets/20-wr-summer-party-chat.svg",
+      "src": "assets/20-wr-summer-party-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

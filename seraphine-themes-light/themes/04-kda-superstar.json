@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/04-kda-superstar.jpg",
+      "src": "assets/hd/04-kda-superstar.webp",
       "rendering": "auto",
       "opacity": 0.78
     },
     "chat": {
-      "src": "assets/04-kda-superstar-chat.svg",
+      "src": "assets/04-kda-superstar-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/06-ocean-song.jpg",
+      "src": "assets/hd/06-ocean-song.webp",
       "rendering": "auto",
       "opacity": 0.8
     },
     "chat": {
-      "src": "assets/06-ocean-song-chat.svg",
+      "src": "assets/06-ocean-song-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

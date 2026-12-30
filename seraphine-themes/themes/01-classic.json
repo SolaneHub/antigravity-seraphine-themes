@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/01-classic.jpg",
+      "src": "assets/hd/01-classic.webp",
       "rendering": "auto",
       "opacity": 0.8
     },
     "chat": {
-      "src": "assets/01-classic-chat.svg",
+      "src": "assets/01-classic-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

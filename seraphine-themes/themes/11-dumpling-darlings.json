@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/11-dumpling-darlings.jpg",
+      "src": "assets/hd/11-dumpling-darlings.webp",
       "rendering": "auto",
       "opacity": 0.8
     },
     "chat": {
-      "src": "assets/11-dumpling-darlings-chat.svg",
+      "src": "assets/11-dumpling-darlings-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }

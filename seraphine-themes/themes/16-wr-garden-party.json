@@ -45,12 +45,12 @@
   },
   "wallpapers": {
     "home": {
-      "src": "assets/hd/16-wr-garden-party.jpg",
+      "src": "assets/hd/16-wr-garden-party.webp",
       "rendering": "auto",
       "opacity": 0.8
     },
     "chat": {
-      "src": "assets/16-wr-garden-party-chat.svg",
+      "src": "assets/16-wr-garden-party-chat.webp",
       "rendering": "auto",
       "opacity": 0.96
     }
